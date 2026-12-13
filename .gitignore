@@ -1,0 +1,19 @@
+# BlueJ
+*.ctxt
+bluej.pkh
+
+# Java
+*.class
+*.log
+hs_err_pid*
+replay_pid*
+
+# Gradle
+.gradle/
+**/build/
+!src/**/build/
+.gradletasknamecache
+
+# IDE files
+.idea/
+out/

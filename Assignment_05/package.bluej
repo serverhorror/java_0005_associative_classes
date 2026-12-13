@@ -1,0 +1,20 @@
+#BlueJ package file
+package.numDependencies=0
+package.numTargets=2
+package.showExtends=true
+package.showUses=true
+project.charset=UTF-8
+target1.height=70
+target1.name=MessagePrinter
+target1.showInterface=false
+target1.type=ClassTarget
+target1.width=120
+target1.x=40
+target1.y=160
+target2.height=70
+target2.name=MessageReader
+target2.showInterface=false
+target2.type=ClassTarget
+target2.width=120
+target2.x=220
+target2.y=160
